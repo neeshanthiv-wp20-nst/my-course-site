@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biology 101 Course Hub</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f8f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2f6f4e;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: white;
+      margin-bottom: 25px;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: #2f6f4e;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #d7e8dc;
+      padding-bottom: 8px;
+    }
+
+    .announcement {
+      background-color: #f8fbf9;
+      padding: 15px;
+      margin-bottom: 12px;
+      border-left: 4px solid #2f6f4e;
+    }
+
+    .announcement h3 {
+      margin-bottom: 5px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: #246b9b;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th,
+    td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #e8f2eb;
+    }
+
+    .contact p {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #2f6f4e;
+      color: white;
+      margin-top: 30px;
+    }
+
+    /* Responsive design for mobile devices */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.7rem;
+      }
+
+      section {
+        padding: 18px;
+      }
+
+      table {
+        font-size: 0.9rem;
+      }
+
+      th,
+      td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Biology 101 Course Hub</h1>
+    <p>
+      Welcome to Biology 101! This course hub contains important announcements,
+      learning resources, assignments, and contact information to help you stay
+      organised throughout the course.
+    </p>
+  </header>
+
+  <main>
+
+    <!-- Announcements -->
+    <section>
+      <h2>Announcements</h2>
+
+      <div class="announcement">
+        <h3>Upcoming Quiz</h3>
+        <p>
+          Quiz 1 will be held next Friday. Please revise Chapters 1–3,
+          especially cell structure and basic biological processes.
+        </p>
+      </div>
+
+      <div class="announcement">
+        <h3>Office Hours</h3>
+        <p>
+          Extra consultation hours will be available this Wednesday from
+          2:00 PM to 4:00 PM.
+        </p>
+      </div>
+
+      <div class="announcement">
+        <h3>Reading Assignment</h3>
+        <p>
+          Please read Chapter 4: Cell Division before our next class.
+          Be prepared to discuss mitosis and meiosis.
+        </p>
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section>
+      <h2>Learning Resources</h2>
+
+      <ul>
+        <li>
+          <a href="https://example.com/biology-textbook" target="_blank">
+            Biology Online Textbook
+          </a>
+        </li>
+
+        <li>
+          <a href="https://example.com/cell-resources" target="_blank">
+            Cell Biology Learning Resources
+          </a>
+        </li>
+
+        <li>
+          <a href="https://example.com/biology-videos" target="_blank">
+            Biology Revision Videos
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Assignments -->
+    <section>
+      <h2>Assignments</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Assignment</th>
+            <th>Due Date</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Assignment 1: Cell Structure Worksheet</td>
+            <td>10 September 2026</td>
+          </tr>
+
+          <tr>
+            <td>Assignment 2: Photosynthesis Report</td>
+            <td>24 September 2026</td>
+          </tr>
+
+          <tr>
+            <td>Assignment 3: Genetics Presentation</td>
+            <td>8 October 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+      <h2>Contact</h2>
+
+      <p><strong>Teacher:</strong> Your Name</p>
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:yourname@example.com">
+          yourname@example.com
+        </a>
+      </p>
+
+      <p>
+        <strong>Office Hours:</strong>
+        Monday and Wednesday, 2:00 PM – 4:00 PM
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Biology 101 Course Hub</p>
+  </footer>
+
+</body>
+</html>
